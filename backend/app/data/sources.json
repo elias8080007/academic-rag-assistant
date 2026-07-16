@@ -1,0 +1,132 @@
+[
+  {
+    "id": "gsu_cs_course_descriptions",
+    "title": "GSU Computer Science Course Descriptions and Schedule",
+    "source_type": "webpage",
+    "url": "https://csds.gsu.edu/course-descriptions-schedule/",
+    "document_type": "course_descriptions",
+    "university": "Georgia State University",
+    "department": "Computer Science",
+    "status": "active"
+  },
+  {
+    "id": "gsu_cs_four_year_plan",
+    "title": "GSU B.S. in Computer Science Four-Year Plan of Study",
+    "source_type": "webpage",
+    "url": "https://csds.gsu.edu/b-s-in-computer-science-four-year-plan-of-study/",
+    "document_type": "program_plan",
+    "university": "Georgia State University",
+    "department": "Computer Science",
+    "status": "active"
+  },
+  {
+    "id": "gsu_university_policies",
+    "title": "GSU University Policies",
+    "source_type": "webpage",
+    "url": "https://www.gsu.edu/university-policies/",
+    "document_type": "academic_policy",
+    "university": "Georgia State University",
+    "department": "General",
+    "status": "active"
+  },
+  {
+    "id": "gsu_cs_undergraduate_programs",
+    "title": "GSU Computer Science Undergraduate Programs",
+    "source_type": "webpage",
+    "url": "https://csds.gsu.edu/undergraduate/",
+    "document_type": "program_description",
+    "university": "Georgia State University",
+    "department": "Computer Science",
+    "status": "active"
+  },
+  {
+    "id": "gsu_cs_required_courses_catalog",
+    "title": "GSU Computer Science Required Courses Catalog",
+    "source_type": "webpage",
+    "url": "https://catalogs.gsu.edu/pdp/?catalog=4&program=873",
+    "document_type": "degree_requirements",
+    "university": "Georgia State University",
+    "department": "Computer Science",
+    "status": "active"
+  },
+  {
+    "id": "gsu_cs_concentration_catalog",
+    "title": "GSU Computer Science Concentration Catalog",
+    "source_type": "webpage",
+    "url": "https://catalogs.gsu.edu/pdp/?catalog=25&program=5730",
+    "document_type": "degree_requirements",
+    "university": "Georgia State University",
+    "department": "Computer Science",
+    "status": "active"
+  },
+  {
+    "id": "gsu_admissions_home",
+    "title": "GSU Undergraduate Admissions",
+    "source_type": "webpage",
+    "url": "https://admissions.gsu.edu/",
+    "document_type": "admissions",
+    "university": "Georgia State University",
+    "department": "Admissions",
+    "status": "active"
+  },
+  {
+    "id": "gsu_apply_page",
+    "title": "Apply to Georgia State University",
+    "source_type": "webpage",
+    "url": "https://undergradapply.gsu.edu/apply/",
+    "document_type": "admissions",
+    "university": "Georgia State University",
+    "department": "Admissions",
+    "status": "active"
+  },
+  {
+    "id": "gsu_online_how_to_apply",
+    "title": "Georgia State Online How to Apply",
+    "source_type": "webpage",
+    "url": "https://online.gsu.edu/how-to-apply/",
+    "document_type": "admissions",
+    "university": "Georgia State University",
+    "department": "Admissions",
+    "status": "active"
+  },
+  {
+    "id": "gsu_admissions_tuition",
+    "title": "GSU Admissions Tuition",
+    "source_type": "webpage",
+    "url": "https://admissions.gsu.edu/tuition/",
+    "document_type": "tuition",
+    "university": "Georgia State University",
+    "department": "Admissions",
+    "status": "active"
+  },
+  {
+    "id": "gsu_sfs_tuition_breakdown",
+    "title": "GSU Student Financial Services Tuition and Fees Charts",
+    "source_type": "webpage",
+    "url": "https://sfs.gsu.edu/resources/tuition/tuition-breakdown/",
+    "document_type": "tuition",
+    "university": "Georgia State University",
+    "department": "Student Financial Services",
+    "status": "active"
+  },
+  {
+    "id": "gsu_sfs_important_dates",
+    "title": "GSU Student Financial Services Important Dates",
+    "source_type": "webpage",
+    "url": "https://sfs.gsu.edu/important-dates/",
+    "document_type": "financial_aid",
+    "university": "Georgia State University",
+    "department": "Student Financial Services",
+    "status": "active"
+  },
+  {
+    "id": "gsu_academic_calendar_exam_schedules",
+    "title": "GSU Semester Calendars and Exam Schedules",
+    "source_type": "webpage",
+    "url": "https://registrar.gsu.edu/registration/semester-calendars-exam-schedules/",
+    "document_type": "academic_calendar",
+    "university": "Georgia State University",
+    "department": "Registrar",
+    "status": "active"
+  }
+]
